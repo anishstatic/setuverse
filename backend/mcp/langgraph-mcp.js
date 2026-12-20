@@ -11,7 +11,10 @@ const adapter = new MCPAdapter({
     setuverse:{
         transport:"stdio",
         command:process.execPath,
-        args:[serverPath]
+        args:[serverPath],
+        env:{
+          ...process.env
+        }
     }
   },
 });
