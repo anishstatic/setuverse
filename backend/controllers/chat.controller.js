@@ -1,6 +1,6 @@
 import Agent from "../models/agent.model.js"
 import { createAgentGraph, resumeAgentGraph } from "../utils/agentGraph.js"
-import chatGraph from "../utils/ChatGraph.js"
+import chatGraph from "../utils/chatGraph.js"
 import { HumanMessage } from "@langchain/core/messages"
 import { deductCredits } from "../utils/deductCredits.js"
 
